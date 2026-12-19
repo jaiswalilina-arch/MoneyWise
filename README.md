@@ -56,5 +56,5 @@ No installation is needed. Open `index.html` in any modern browser, or visit the
 
 ## Author
 
-YOUR NAME – Indian AI Builder Challenge 2026, Screening Round
+Ilina Jaiswal– Indian AI Builder Challenge 2026, Screening Round
 
