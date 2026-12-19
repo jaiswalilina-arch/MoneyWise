@@ -2,8 +2,10 @@
 # 💸 MoneyWise – Pocket Money & Savings Tracker
 
 MoneyWise helps students track their pocket money, see where it goes, and save for something they want. You log money received and money spent, set a savings goal with a target date, and get simple alerts such as how much to save each 
+
+
 **Live link**: https://jaiswalilina-arch.github.io/MoneyWise/
-**Demo video:** PASTE-YOUR-VIDEO-LINK-HERE
+**Demo video:** https://drive.google.com/file/d/1Tftduzecn2EF_c12WDzxqxWwLRvcVx_c/view?usp=drivesdk
 
 | Mobile | Desktop |
 |---|---|
